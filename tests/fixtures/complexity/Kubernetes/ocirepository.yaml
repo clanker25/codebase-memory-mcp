@@ -1,0 +1,9 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: OCIRepository
+metadata:
+  name: web-chart
+spec:
+  interval: 14m
+  ref:
+    tag: 2.2.3
+  url: oci://ghcr.io/acme/charts/web-app
